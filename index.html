@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b1d">
+<meta name="description" content="MariiDev — moje projekty, aplikacje i pliki do pobrania.">
+<title>MariiDev | Projects & Downloads</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #0d0915;
+  --panel: #171020;
+  --purple: #a855f7;
+  --text: #f5efff;
+  --muted: #a397b2;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Manrope, sans-serif;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(1050px, 90%);
+  margin: auto;
+}
+
+header {
+  height: 85px;
+  border-bottom: 1px solid #ffffff12;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.logo span { color: #b66cff; }
+
+nav { display: flex; gap: 27px; }
+
+nav a {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+nav a:hover { color: white; }
+
+.hero {
+  padding: 105px 0 90px;
+}
+
+.label {
+  color: #c18aff;
+  font: 11px 'DM Mono', monospace;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 75px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+  margin: 22px 0;
+}
+
+.gradient {
+  background: linear-gradient(90deg, #d6a5ff, #8b43ed);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  max-width: 520px;
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 23px;
+  padding: 14px 21px;
+  border-radius: 8px;
+  background: linear-gradient(100deg, #a855f7, #7135d6);
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 8px 30px #8b35ee30;
+}
+
+.button:hover { filter: brightness(1.2); }
+
+.section { padding: 65px 0; }
+
+.section h2 {
+  font-size: 32px;
+  letter-spacing: -1px;
+}
+
+.section-desc {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.project {
+  background: var(--panel);
+  border: 1px solid #ffffff15;
+  border-radius: 13px;
+  overflow: hidden;
+  transition: .2s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  border-color: #a855f766;
+}
+
+.project-image {
+  height: 145px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #7337a7, #241331);
+  font-size: 55px;
+}
+
+.project-content { padding: 22px; }
+
+.tag {
+  color: #c18aff;
+  font: 10px 'DM Mono', monospace;
+}
+
+.project h3 { margin: 12px 0 8px; }
+
+.project p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  min-height: 45px;
+}
+
+.download {
+  display: inline-block;
+  margin-top: 15px;
+  color: #c99aff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.download:hover { color: white; }
+
+.about {
+  padding: 55px 0;
+  border-block: 1px solid #ffffff12;
+  background: #15101e;
+}
+
+.about p {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.social {
+  padding: 16px 22px;
+  border: 1px solid #ffffff20;
+  background: var(--panel);
+  border-radius: 9px;
+  font-size: 12px;
+  transition: .2s;
+}
+
+.social:hover {
+  border-color: var(--purple);
+  color: #d6a5ff;
+}
+
+footer {
+  padding: 30px 0;
+  margin-top: 50px;
+  border-top: 1px solid #ffffff15;
+  color: #81748e;
+  font-size: 10px;
+  text-align: center;
+}
+
+@media(max-width:600px) {
+  nav { gap: 12px; }
+  nav a { font-size: 10px; }
+  .hero { padding: 75px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="container">
+  <a class="logo" href="#">Marii<span>Dev.</span></a>
+  <nav>
+    <a href="#projects">Projekty</a>
+    <a href="#about">O mnie</a>
+    <a href="#socials">Sociale</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero container">
+  <div class="label">PERSONAL PROJECT HUB</div>
+  <h1>Ideas into<br><span class="gradient">reality.</span></h1>
+  <p>
+    Witaj w MariiDev! To miejsce, w którym publikuję
+    swoje projekty, aplikacje, eksperymenty i pliki
+    do pobrania. Sprawdź, co stworzyłem.
+  </p>
+  <a class="button" href="#projects">ODKRYJ PROJEKTY ↓</a>
+</section>
+
+<section class="section container" id="projects">
+  <div class="label">MY WORK / 01</div>
+  <h2>Moje <span class="gradient">projekty.</span></h2>
+  <p class="section-desc">Aplikacje, gry i inne rzeczy, które tworzę.</p>
+
+  <div class="projects">
+
+    <article class="project">
+      <div class="project-image">♟</div>
+      <div class="project-content">
+        <div class="tag">GAME / APPLICATION</div>
+        <h3>Chess Project</h3>
+        <p>Moja własna aplikacja szachowa. Więcej informacji już wkrótce.</p>
+        <a class="download" href="projects/chess.zip" download>
+          POBIERZ ZIP ↓
+        </a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-image">⌘</div>
+      <div class="project-content">
+        <div class="tag">COMING SOON</div>
+        <h3>New Project</h3>
+        <p>Kolejny projekt pojawi się tutaj już niedługo.</p>
+        <span class="download">WKRÓTCE...</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="label">ABOUT ME / 02</div>
+    <h2>Hej, tu <span class="gradient">MariiDev.</span></h2>
+    <p>
+      Jestem twórcą projektów i różnych eksperymentów.
+      Ta strona jest moim własnym miejscem w internecie,
+      gdzie możesz znaleźć moje prace i pobrać je na swój komputer.
+    </p>
+  </div>
+</section>
+
+<section class="section container" id="socials">
+  <div class="label">FIND ME ONLINE / 03</div>
+  <h2>Znajdź mnie <span class="gradient">online.</span></h2>
+  <p class="section-desc">Moje profile i miejsca, w których możesz mnie znaleźć.</p>
+
+  <div class="socials">
+    <a class="social" href="https://youtube.com/" target="_blank" rel="noopener">▶ YouTube ↗</a>
+    <a class="social" href="https://github.com/MariiWasTaken" target="_blank" rel="noopener">⌘ GitHub ↗</a>
+    <a class="social" href="https://discord.com/" target="_blank" rel="noopener">◈ Discord ↗</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> MARiiDEV. ALL RIGHTS RESERVED.
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
